@@ -1,0 +1,16 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(?<slug>[^.]+)\\.beautyautopilot\\.com"
+        }
+      ],
+      "destination": "/sites/:slug/index.html"
+    }
+  ]
+}
